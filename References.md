@@ -1,6 +1,15 @@
 **Collection of relevant links and online data sources**
 -
 
-**Tidal data**
+**Tidal elevation data**
 <br>
 http://uhslc.soest.hawaii.edu/datainfo/
+
+**Shadow mapping**
+<br>
+https://www.nytimes.com/interactive/2016/12/21/upshot/Mapping-the-Shadows-of-New-York-City.html?hp&action=click&pgtype=Homepage&clickSource=story-heading&module=second-column-region&region=top-news&WT.nav=top-news&_r=1
+
+**Elevation (topographic lidar)**
+<br>
+https://coast.noaa.gov/dataregistry/search/collection/info/coastallidar?redirect=301ocm
+
