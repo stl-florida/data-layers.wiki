@@ -16,3 +16,7 @@ https://coast.noaa.gov/dataregistry/search/collection/info/coastallidar?redirect
 **Census data**
 <br>
 http://www.census.gov/data/developers/data-sets.html
+
+**Florida Data Explorer**
+<br>
+http://www.fgdl.org/metadataexplorer/explorer.jsp
