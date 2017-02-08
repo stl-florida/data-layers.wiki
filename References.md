@@ -21,6 +21,11 @@ http://www.census.gov/data/developers/data-sets.html
 <br>
 http://www.fgdl.org/metadataexplorer/explorer.jsp
 
+**Florida Evacuation and disaster Data**
+<br>
+http://www.floridadisaster.org/gis/data/index.htm#stormsurge
+<hr>
+
 **TURF.JS**
 <br>
 js lib for geoanalysis
