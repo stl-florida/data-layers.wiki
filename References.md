@@ -26,3 +26,8 @@ http://www.fgdl.org/metadataexplorer/explorer.jsp
 js lib for geoanalysis
 <br>
 http://turfjs.org/docs.html
+
+**vt-Geojson**
+<br>
+Geojson from vector tiles
+https://github.com/developmentseed/vt-geojson
