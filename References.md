@@ -26,6 +26,10 @@ http://www.fgdl.org/metadataexplorer/explorer.jsp
 http://www.floridadisaster.org/gis/data/index.htm#stormsurge
 <hr>
 
+**NOAA sea level rise data**
+<br>
+https://coast.noaa.gov/slrdata/
+<hr>
 **TURF.JS**
 <br>
 js lib for geoanalysis
