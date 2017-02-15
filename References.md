@@ -24,7 +24,6 @@ http://www.fgdl.org/metadataexplorer/explorer.jsp
 **Florida Evacuation and disaster Data**
 <br>
 http://www.floridadisaster.org/gis/data/index.htm#stormsurge
-<hr>
 
 **NOAA sea level rise data**
 <br>
