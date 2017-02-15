@@ -28,6 +28,8 @@ http://www.floridadisaster.org/gis/data/index.htm#stormsurge
 **NOAA sea level rise data**
 <br>
 https://coast.noaa.gov/slrdata/
+***Mapping services for the data***<br>
+https://coast.noaa.gov/arcgis/rest/services/dc_slr/
 <hr>
 **TURF.JS**
 <br>
